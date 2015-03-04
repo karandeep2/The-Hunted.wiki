@@ -3,6 +3,6 @@
 ## Planned Features
 
 ### High-Priority
-* Complete mouse project and merge with main project.
-* Start creation of a server addon to electro-server from the game.
-* Remove Herobrine
+1.Start creation of a server addon to electro-server from the game.
+2.Complete mouse project and merge with main project.
+3.Remove Herobrine
